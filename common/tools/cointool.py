@@ -305,8 +305,18 @@ def check_btc(coins: Coins) -> bool:
     if print_collision_buckets(slip44, "value", strict=True):
         check_passed = False
 
+    # Radiant shares Bitcoin's base58 version bytes and dropped cashaddr, so it
+    # cannot avoid this collision. Accepted knowingly: the amount and account
+    # shown on-screen are RXD-denominated, and RXD is barred from Bitcoin's
+    # derivation paths (see _allow_bitcoin_paths in apps.bitcoin.keychain).
+    address_type_exempt = {"bitcoin:RXD", "bitcoin:tRXD"}
+
     # only check address_type on coins that don't use cashaddr
-    nocashaddr = [coin for coin in coins if not coin.get("cashaddr_prefix")]
+    nocashaddr = [
+        coin
+        for coin in coins
+        if not coin.get("cashaddr_prefix") and coin["key"] not in address_type_exempt
+    ]
 
     print("Checking address_type collisions...")
     address_type = find_collisions(nocashaddr, "address_type")

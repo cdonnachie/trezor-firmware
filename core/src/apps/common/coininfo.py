@@ -36,6 +36,7 @@ class CoinInfo:
         fork_id: int | None,
         force_bip143: bool,
         decred: bool,
+        radiant: bool,
         negative_fee: bool,
         curve_name: str,
         extra_data: bool,
@@ -63,6 +64,7 @@ class CoinInfo:
         self.fork_id = fork_id
         self.force_bip143 = force_bip143
         self.decred = decred
+        self.radiant = radiant
         self.negative_fee = negative_fee
         self.curve_name = curve_name
         self.extra_data = extra_data
@@ -117,6 +119,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -146,6 +149,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -175,6 +179,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -204,6 +209,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -234,6 +240,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -263,6 +270,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -292,6 +300,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -321,6 +330,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -350,6 +360,7 @@ def by_name(name: str) -> CoinInfo:
                     42,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -379,6 +390,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -408,6 +420,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -437,6 +450,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -466,6 +480,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -495,6 +510,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -524,6 +540,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -553,6 +570,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -582,6 +600,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -611,6 +630,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -640,6 +660,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -669,6 +690,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -698,6 +720,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -727,6 +750,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     True,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -756,6 +780,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -785,6 +810,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -814,6 +840,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -843,6 +870,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -872,6 +900,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -901,6 +930,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -930,6 +960,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -959,6 +990,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -988,6 +1020,67 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant":
+                return CoinInfo(
+                    name,  # coin_name
+                    "RXD",  # coin_shortcut
+                    8,  # decimals
+                    0,  # address_type
+                    5,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x0488b21e,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    512,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant Testnet":
+                return CoinInfo(
+                    name,  # coin_name
+                    "tRXD",  # coin_shortcut
+                    8,  # decimals
+                    111,  # address_type
+                    196,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x043587cf,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    1,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1017,6 +1110,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1046,6 +1140,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1075,6 +1170,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1104,6 +1200,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -1133,6 +1230,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -1162,6 +1260,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -1191,6 +1290,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1220,6 +1320,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1249,6 +1350,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1278,6 +1380,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1307,6 +1410,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1336,6 +1440,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1365,6 +1470,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -1394,6 +1500,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -1423,6 +1530,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1452,6 +1560,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1483,6 +1592,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -1512,6 +1622,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -1541,6 +1652,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -1570,6 +1682,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -1600,6 +1713,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1629,6 +1743,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1658,6 +1773,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1687,6 +1803,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1716,6 +1833,7 @@ def by_name(name: str) -> CoinInfo:
                     79,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1745,6 +1863,7 @@ def by_name(name: str) -> CoinInfo:
                     79,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1774,6 +1893,7 @@ def by_name(name: str) -> CoinInfo:
                     42,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1803,6 +1923,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1832,6 +1953,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1861,6 +1983,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -1890,6 +2013,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -1919,6 +2043,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -1948,6 +2073,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     True,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-decred',  # curve_name
                     False,  # extra_data
@@ -1977,6 +2103,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     True,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-decred',  # curve_name
                     False,  # extra_data
@@ -2006,6 +2133,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2035,6 +2163,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2064,6 +2193,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2093,6 +2223,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2122,6 +2253,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -2151,6 +2283,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -2180,6 +2313,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -2209,6 +2343,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2238,6 +2373,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -2267,6 +2403,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -2296,6 +2433,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     True,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -2325,6 +2463,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -2354,6 +2493,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2383,6 +2523,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2412,6 +2553,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2441,6 +2583,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2470,6 +2613,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2499,6 +2643,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2528,6 +2673,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2557,6 +2703,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2586,6 +2733,67 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant":
+                return CoinInfo(
+                    name,  # coin_name
+                    "RXD",  # coin_shortcut
+                    8,  # decimals
+                    0,  # address_type
+                    5,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x0488b21e,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    512,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant Testnet":
+                return CoinInfo(
+                    name,  # coin_name
+                    "tRXD",  # coin_shortcut
+                    8,  # decimals
+                    111,  # address_type
+                    196,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x043587cf,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    1,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2615,6 +2823,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2644,6 +2853,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2673,6 +2883,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2702,6 +2913,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -2731,6 +2943,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -2760,6 +2973,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -2789,6 +3003,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2818,6 +3033,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2847,6 +3063,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2876,6 +3093,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2905,6 +3123,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2934,6 +3153,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2963,6 +3183,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -2992,6 +3213,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -3021,6 +3243,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -3050,6 +3273,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3079,6 +3303,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3110,6 +3335,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -3139,6 +3365,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -3168,6 +3395,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -3197,6 +3425,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -3227,6 +3456,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3256,6 +3486,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3285,6 +3516,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3314,6 +3546,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3343,6 +3576,7 @@ def by_name(name: str) -> CoinInfo:
                     42,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3372,6 +3606,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3401,6 +3636,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3430,6 +3666,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3459,6 +3696,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3488,6 +3726,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3517,6 +3756,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3546,6 +3786,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -3575,6 +3816,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -3604,6 +3846,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -3633,6 +3876,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3662,6 +3906,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -3691,6 +3936,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -3720,6 +3966,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     True,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -3749,6 +3996,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -3778,6 +4026,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3807,6 +4056,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3836,6 +4086,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3865,6 +4116,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3894,6 +4146,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3923,6 +4176,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3952,6 +4206,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -3981,6 +4236,67 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant":
+                return CoinInfo(
+                    name,  # coin_name
+                    "RXD",  # coin_shortcut
+                    8,  # decimals
+                    0,  # address_type
+                    5,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x0488b21e,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    512,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant Testnet":
+                return CoinInfo(
+                    name,  # coin_name
+                    "tRXD",  # coin_shortcut
+                    8,  # decimals
+                    111,  # address_type
+                    196,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x043587cf,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    1,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4010,6 +4326,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4039,6 +4356,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4068,6 +4386,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4097,6 +4416,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -4126,6 +4446,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -4155,6 +4476,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -4184,6 +4506,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4213,6 +4536,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4242,6 +4566,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4271,6 +4596,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4300,6 +4626,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4329,6 +4656,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4358,6 +4686,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -4387,6 +4716,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -4416,6 +4746,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4445,6 +4776,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4476,6 +4808,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -4505,6 +4838,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -4534,6 +4868,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -4563,6 +4898,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -4593,6 +4929,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4622,6 +4959,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4651,6 +4989,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4680,6 +5019,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4709,6 +5049,7 @@ def by_name(name: str) -> CoinInfo:
                     42,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4738,6 +5079,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4767,6 +5109,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4796,6 +5139,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4825,6 +5169,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4854,6 +5199,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4883,6 +5229,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -4912,6 +5259,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -4941,6 +5289,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -4970,6 +5319,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -4999,6 +5349,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5028,6 +5379,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -5057,6 +5409,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -5086,6 +5439,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     True,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -5115,6 +5469,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -5144,6 +5499,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5173,6 +5529,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5202,6 +5559,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5231,6 +5589,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5260,6 +5619,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5289,6 +5649,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5318,6 +5679,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5347,6 +5709,67 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant":
+                return CoinInfo(
+                    name,  # coin_name
+                    "RXD",  # coin_shortcut
+                    8,  # decimals
+                    0,  # address_type
+                    5,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x0488b21e,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    512,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant Testnet":
+                return CoinInfo(
+                    name,  # coin_name
+                    "tRXD",  # coin_shortcut
+                    8,  # decimals
+                    111,  # address_type
+                    196,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x043587cf,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    1,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5376,6 +5799,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5405,6 +5829,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5434,6 +5859,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5463,6 +5889,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -5492,6 +5919,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -5521,6 +5949,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -5550,6 +5979,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5579,6 +6009,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5608,6 +6039,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5637,6 +6069,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5666,6 +6099,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5695,6 +6129,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5724,6 +6159,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -5753,6 +6189,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -5782,6 +6219,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5811,6 +6249,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5842,6 +6281,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -5871,6 +6311,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -5900,6 +6341,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -5929,6 +6371,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -5959,6 +6402,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -5988,6 +6432,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6017,6 +6462,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6046,6 +6492,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6075,6 +6522,7 @@ def by_name(name: str) -> CoinInfo:
                     42,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6104,6 +6552,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6133,6 +6582,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6162,6 +6612,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6191,6 +6642,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6220,6 +6672,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6249,6 +6702,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6278,6 +6732,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -6307,6 +6762,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -6336,6 +6792,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -6365,6 +6822,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6394,6 +6852,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -6423,6 +6882,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -6452,6 +6912,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     True,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -6481,6 +6942,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -6510,6 +6972,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6539,6 +7002,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6568,6 +7032,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6597,6 +7062,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6626,6 +7092,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6655,6 +7122,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6684,6 +7152,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6713,6 +7182,67 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant":
+                return CoinInfo(
+                    name,  # coin_name
+                    "RXD",  # coin_shortcut
+                    8,  # decimals
+                    0,  # address_type
+                    5,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x0488b21e,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    512,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant Testnet":
+                return CoinInfo(
+                    name,  # coin_name
+                    "tRXD",  # coin_shortcut
+                    8,  # decimals
+                    111,  # address_type
+                    196,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x043587cf,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    1,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6742,6 +7272,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6771,6 +7302,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6800,6 +7332,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6829,6 +7362,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -6858,6 +7392,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -6887,6 +7422,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -6916,6 +7452,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6945,6 +7482,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -6974,6 +7512,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7003,6 +7542,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7032,6 +7572,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7061,6 +7602,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7090,6 +7632,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -7119,6 +7662,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -7148,6 +7692,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7177,6 +7722,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7208,6 +7754,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -7237,6 +7784,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -7266,6 +7814,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -7295,6 +7844,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -7325,6 +7875,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7354,6 +7905,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7383,6 +7935,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7412,6 +7965,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7441,6 +7995,7 @@ def by_name(name: str) -> CoinInfo:
                     42,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7470,6 +8025,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7499,6 +8055,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7528,6 +8085,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7557,6 +8115,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7586,6 +8145,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7615,6 +8175,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7644,6 +8205,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -7673,6 +8235,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -7702,6 +8265,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -7731,6 +8295,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7760,6 +8325,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -7789,6 +8355,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -7818,6 +8385,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     True,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -7847,6 +8415,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -7876,6 +8445,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7905,6 +8475,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7934,6 +8505,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7963,6 +8535,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -7992,6 +8565,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8021,6 +8595,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8050,6 +8625,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8079,6 +8655,67 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant":
+                return CoinInfo(
+                    name,  # coin_name
+                    "RXD",  # coin_shortcut
+                    8,  # decimals
+                    0,  # address_type
+                    5,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x0488b21e,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    512,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant Testnet":
+                return CoinInfo(
+                    name,  # coin_name
+                    "tRXD",  # coin_shortcut
+                    8,  # decimals
+                    111,  # address_type
+                    196,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x043587cf,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    1,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8108,6 +8745,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8137,6 +8775,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8166,6 +8805,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8195,6 +8835,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -8224,6 +8865,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -8253,6 +8895,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -8282,6 +8925,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8311,6 +8955,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8340,6 +8985,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8369,6 +9015,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8398,6 +9045,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8427,6 +9075,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8456,6 +9105,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -8485,6 +9135,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -8514,6 +9165,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8543,6 +9195,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8574,6 +9227,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -8603,6 +9257,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -8632,6 +9287,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -8661,6 +9317,7 @@ def by_name(name: str) -> CoinInfo:
                 None,  # fork_id
                 False,  # force_bip143
                 False,  # decred
+                False,  # radiant
                 False,  # negative_fee
                 'secp256k1',  # curve_name
                 False,  # extra_data
@@ -8691,6 +9348,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8720,6 +9378,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8749,6 +9408,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8778,6 +9438,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8807,6 +9468,7 @@ def by_name(name: str) -> CoinInfo:
                     42,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8836,6 +9498,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8865,6 +9528,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8894,6 +9558,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8923,6 +9588,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8952,6 +9618,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -8981,6 +9648,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9010,6 +9678,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -9039,6 +9708,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -9068,6 +9738,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -9097,6 +9768,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9126,6 +9798,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -9155,6 +9828,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-groestl',  # curve_name
                     False,  # extra_data
@@ -9184,6 +9858,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     True,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -9213,6 +9888,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -9242,6 +9918,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9271,6 +9948,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9300,6 +9978,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9329,6 +10008,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9358,6 +10038,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9387,6 +10068,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9416,6 +10098,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9445,6 +10128,67 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant":
+                return CoinInfo(
+                    name,  # coin_name
+                    "RXD",  # coin_shortcut
+                    8,  # decimals
+                    0,  # address_type
+                    5,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x0488b21e,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    512,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
+                    False,  # negative_fee
+                    'secp256k1',  # curve_name
+                    False,  # extra_data
+                    False,  # timestamp
+                    False,  # overwintered
+                    None,  # confidential_assets
+                )
+            if name == "Radiant Testnet":
+                return CoinInfo(
+                    name,  # coin_name
+                    "tRXD",  # coin_shortcut
+                    8,  # decimals
+                    111,  # address_type
+                    196,  # address_type_p2sh
+                    50000000,  # maxfee_kb
+                    "Bitcoin Signed Message:\n",  # signed_message_header
+                    0x043587cf,  # xpub_magic
+                    None,  # xpub_magic_segwit_p2sh
+                    None,  # xpub_magic_segwit_native
+                    None,  # xpub_magic_multisig_segwit_p2sh
+                    None,  # xpub_magic_multisig_segwit_native
+                    None,  # bech32_prefix
+                    None,  # cashaddr_prefix
+                    1,  # slip44
+                    False,  # segwit
+                    False,  # taproot
+                    0,  # fork_id
+                    True,  # force_bip143
+                    False,  # decred
+                    True,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9474,6 +10218,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9503,6 +10248,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9532,6 +10278,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9561,6 +10308,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -9590,6 +10338,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1-smart',  # curve_name
                     False,  # extra_data
@@ -9619,6 +10368,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -9648,6 +10398,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9677,6 +10428,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9706,6 +10458,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9735,6 +10488,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9764,6 +10518,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9793,6 +10548,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9822,6 +10578,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -9851,6 +10608,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     True,  # extra_data
@@ -9880,6 +10638,7 @@ def by_name(name: str) -> CoinInfo:
                     0,  # fork_id
                     True,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data
@@ -9909,6 +10668,7 @@ def by_name(name: str) -> CoinInfo:
                     None,  # fork_id
                     False,  # force_bip143
                     False,  # decred
+                    False,  # radiant
                     False,  # negative_fee
                     'secp256k1',  # curve_name
                     False,  # extra_data

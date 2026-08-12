@@ -81,6 +81,10 @@ async def sign_tx(
                 from . import zcash_v4
 
                 signer_class = zcash_v4.ZcashV4
+        elif coin.radiant:
+            from . import radiant
+
+            signer_class = radiant.Radiant
         else:
             from . import bitcoinlike
 

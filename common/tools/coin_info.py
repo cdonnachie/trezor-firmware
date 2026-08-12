@@ -254,6 +254,7 @@ BTC_CHECKS = [
     check_key("slip44", int),
     check_key("segwit", bool),
     check_key("decred", bool),
+    check_key("radiant", bool),
     check_key("fork_id", int, nullable=True),
     check_key("force_bip143", bool),
     check_key("default_fee_b", dict),
@@ -303,6 +304,16 @@ def validate_btc(coin: Coin) -> list[str]:
     if coin["is_testnet"] and coin["slip44"] != 1:
         errors.append("testnet coins must use slip44 coin type 1")
 
+    if coin["radiant"]:
+        # The Radiant preimage is BIP143 plus a hashOutputHashes commitment,
+        # and is only reachable through the SIGHASH_FORKID signing path.
+        if not coin["force_bip143"]:
+            errors.append("radiant coins must set force_bip143")
+        if coin["fork_id"] is None:
+            errors.append("radiant coins must define fork_id")
+        if coin["segwit"] or coin["decred"] or coin["overwintered"]:
+            errors.append("radiant is incompatible with segwit/decred/overwintered")
+
     if coin["segwit"]:
         if coin["bech32_prefix"] is None:
             errors.append("bech32_prefix must be defined for segwit-enabled coin")
@@ -336,6 +347,9 @@ def _load_btc_coins() -> Coins:
             icon=str(file.with_suffix(".png")),
             is_testnet=get_btc_testnet_status(coin["coin_label"]),
         )
+        # Radiant extends the BIP143 preimage with an extra hashOutputHashes
+        # commitment. Defaulted here so existing definitions need not list it.
+        coin.setdefault("radiant", False)
         coins.append(coin)
 
     return coins

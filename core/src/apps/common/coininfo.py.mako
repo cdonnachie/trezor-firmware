@@ -36,6 +36,7 @@ class CoinInfo:
         fork_id: int | None,
         force_bip143: bool,
         decred: bool,
+        radiant: bool,
         negative_fee: bool,
         curve_name: str,
         extra_data: bool,
@@ -63,6 +64,7 @@ class CoinInfo:
         self.fork_id = fork_id
         self.force_bip143 = force_bip143
         self.decred = decred
+        self.radiant = radiant
         self.negative_fee = negative_fee
         self.curve_name = curve_name
         self.extra_data = extra_data
@@ -126,6 +128,7 @@ ATTRIBUTES = (
     ("fork_id", black_repr),
     ("force_bip143", bool),
     ("decred", bool),
+    ("radiant", bool),
     ("negative_fee", bool),
     ("curve_name", lambda r: repr(r.replace("_", "-"))),
     ("extra_data", bool),

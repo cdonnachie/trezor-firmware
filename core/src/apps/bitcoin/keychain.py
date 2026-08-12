@@ -167,6 +167,26 @@ def validate_path_against_script_type(
     )
 
 
+def _allow_bitcoin_paths(coin: coininfo.CoinInfo) -> bool:
+    """Whether this coin may also be used on Bitcoin's coin_type paths.
+
+    Some wallets such as Electron-Cash (BCH) store coins on Bitcoin paths, and
+    SIGHASH_FORKID makes the resulting signatures worthless on Bitcoin's chain,
+    so allowing it is safe for those coins. Testnet coins are always excluded:
+    an attacker could otherwise trick the user into spending mainnet coins on a
+    Bitcoin path by signing a seemingly harmless testnet transaction.
+
+    Coins whose addresses are indistinguishable from Bitcoin's -- version byte
+    zero and no cashaddr -- are excluded too. There the user gets no on-screen
+    cue that a Bitcoin-path key is being used for another chain, and message
+    signing commits no fork id at all, so a message signed "for" such a coin is
+    byte-for-byte a valid Bitcoin message signature.
+    """
+    if coin.fork_id is None or coin.slip44 == SLIP44_TESTNET:
+        return False
+    return not (coin.address_type == 0 and coin.cashaddr_prefix is None)
+
+
 def _get_schemas_for_coin(
     coin: coininfo.CoinInfo, unlock_schemas: Iterable[PathSchema] = ()
 ) -> Iterable[PathSchema]:
@@ -180,9 +200,7 @@ def _get_schemas_for_coin(
     ]
 
     # patterns without coin_type field must be treated as if coin_type == 0
-    if coin.slip44 == SLIP44_BITCOIN or (
-        coin.fork_id is not None and coin.slip44 != SLIP44_TESTNET
-    ):
+    if coin.slip44 == SLIP44_BITCOIN or _allow_bitcoin_paths(coin):
         patterns.append(PATTERN_BIP45)
 
     if coin.slip44 == SLIP44_BITCOIN:
@@ -233,13 +251,8 @@ def get_schemas_from_patterns(
 ) -> list[PathSchema]:
     schemas = [PathSchema.parse(pattern, coin.slip44) for pattern in patterns]
 
-    # Some wallets such as Electron-Cash (BCH) store coins on Bitcoin paths.
-    # We can allow spending these coins from Bitcoin paths if the coin has
-    # implemented strong replay protection via SIGHASH_FORKID. However, we
-    # cannot allow spending any testnet coins from Bitcoin paths, because
-    # otherwise an attacker could trick the user into spending BCH on a Bitcoin
-    # path by signing a seemingly harmless BCH Testnet transaction.
-    if coin.fork_id is not None and coin.slip44 != SLIP44_TESTNET:
+    # see _allow_bitcoin_paths
+    if _allow_bitcoin_paths(coin):
         schemas.extend(
             PathSchema.parse(pattern, SLIP44_BITCOIN) for pattern in patterns
         )
