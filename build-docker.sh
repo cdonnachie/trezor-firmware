@@ -355,7 +355,12 @@ for TREZOR_MODEL in ${MODELS[@]}; do
       uv run make clean vendor $MAKE_TARGETS QUIET_MODE=1
       for item in bootloader secmon kernel firmware prodtest; do
         # Append the labeled fingerprint, preceded by '# <artifact name>'.
-        if [ "\$item" != kernel ] && [ -s build-xtask/artifacts/$TREZOR_MODEL/\$item.bin ]; then
+        # Only for production builds: the labels are SLIP-26 signing purposes,
+        # and firmware-fingerprint.py only recognises official vendor headers.
+        # A PRODUCTION=0 build carries the 'UNSAFE, DO NOT USE!' header, which
+        # has no purpose to label, so it would abort the run before the
+        # artifacts below get copied out. Verify those with sha256sum instead.
+        if [ "\$item" != kernel ] && [ "\$PRODUCTION" = "1" ] && [ -s build-xtask/artifacts/$TREZOR_MODEL/\$item.bin ]; then
           src=\$(ls build-xtask/artifacts/pub/\$item-$TREZOR_MODEL*.bin 2>/dev/null | head -n1 || true)
           src=\${src##*/}
           {
